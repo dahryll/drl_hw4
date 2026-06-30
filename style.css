@@ -1,0 +1,91 @@
+legend { /* make the legend look pretty??? i guess*/
+    background-color: darkgreen;
+    border: 3px rgb(0, 0, 0);
+    border-style: dashed;
+    color: gold;
+}
+/* make the fieldset shrink to fit the tex*/
+fieldset{
+    display: inline-block;
+    min-width: auto;
+    max-inline-size: auto;
+}
+
+body{   /* using my usual font for everything*/
+    font-family: 'Courier New', Courier, monospace;
+    margin: 10;
+}
+
+label{              /* new line since it looked wonky th other way I had it */
+    display: block;
+    margin-top: 8px;
+}
+
+button{
+    margin-top: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-style: italic;
+}
+/* error*/
+#error {
+    color: red;
+    font-weight: bold;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 10px 0;
+}
+
+/* table bs, just makes sure the table is usable even if it too big aka scroll bar*/
+#table {
+    max-width: 100%;
+    max-height: 400px;
+    overflow: auto;
+    border: 1px solid silver;
+}
+
+/* attempt to make table look goodd */
+table{
+    border-collapse: collapse;
+}
+
+
+td, th {
+    border: 1px solid rgb(119, 48, 0);
+    padding: 6px 12px;
+    text-align: right;
+    background-color: beige;
+}
+
+/* headers of the tables dont gotta move */
+thead th {
+    position: sticky;
+    top: 0;
+    background: rgb(71, 71, 71);
+    color: black;
+    z-index: 2;
+
+}
+/* rows dont gotta move either if u scroll */
+tbody th {
+    position: sticky;
+    left: 0;
+    background: rgb(71, 71, 71);
+    color: gold;
+    z-index: 1;
+}
+/* top left aint moving */
+thead th:first-child {
+    left: 0;
+    z-index: 3;
+    background: gray;
+}
+
+
+/*make the error labels */
+
+label.error {
+    color: red;
+    font-weight: bold;
+    font-size: larger;
+    display: block;
+}

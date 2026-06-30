@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- making it jquery validation plugin stuff-->
+<script src ="https://code.jquery.com/jquery-3.7.1.min.js"></script> <!-- jquery plugin dl would not work with npm so second best option ig -->
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+<link rel ="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css"> <!-- same as before, jquery beign extremely buggy on my end so adding it here-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW3 Table</title>
+    <link rel="stylesheet" href="style.css">   <!--style sheet linker-->
+</head>
+<body>
+
+    <h1> JavaScript Table </h1>
+    <!--inputs-->
+
+    <form id ="TableStuff" novalidate>    <!-- adding jquery plugin stuff -->
+    <fieldset>
+        <legend>Enter Table X and Y -> </legend>
+        <!--Used the Website as refrence when doing this (in the readme)-->
+        <label>Min Column Val <input type="number" id="mCol" value="" name="mCol"><span id="mColVal"></span> </label></br>
+        <label>Max Column Val  <input type="number" id="maxCol" value="" name="maxCol"><span id="maxColVal"></span></label></br>
+        <label>Min Row Val  <input type="number" id="mRow" value="" name="mRow"><span id="mRowVal"></span></label></br>
+        <label>Max Row Val  <input type="number" id="maxRow" value="" name="maxRow"><span id="maxRowVal"></span></label></br>
+        <!-- addling slider stuff here-->
+        <div id="mColSlider"></div>
+        <div id="maxColSlider"></div>
+        <div id="mRowSlider"></div>
+        <div id="maxRowSlider"></div>
+
+        <button type="submit">Make Table</button>
+    </fieldset>
+    </form>
+    <!--error checking-->
+    <div id="error"></div>
+
+    <!--table making-->
+    <div id="table"></div>
+
+    <!-- gotta make some tabs nwo -->
+     <div id="tabs">
+        <ul></ul>
+     </div>
+
+    <script src="table.js"></script>
+
+
+</body>
+</html>
